@@ -1,4 +1,4 @@
-This document provides set of guidelines for reviewing the proposals. This is an early draft and up for discussion.
+This document provides set of guidelines for reviewing the proposals. 
 
 
 **Role of Reviewers**
