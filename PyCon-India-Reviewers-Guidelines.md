@@ -37,5 +37,6 @@ proposers through junction setup for CFP (http://in.pycon.org/cfp/pycon-india-20
 * Feedback on why a proposal is accepted/rejected should be updated in junction.
 
 **Workshops**
-   * Workshops are for 2 hours and 30 minutes. This requires hands on experience. Scope of the workshop and the take away from attending the workshop need to be carefully crafted.
-  * It is highly recommended for proposers to upload the workshop content.
+
+* Workshops are for 2 hours and 30 minutes. This requires hands on experience. Scope of the workshop and the take away from attending the workshop need to be carefully crafted.
+* It is highly recommended for proposers to upload the workshop content.
