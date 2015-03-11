@@ -28,7 +28,7 @@ proposers through junction setup for CFP (http://in.pycon.org/cfp/pycon-india-20
 * Reviewers are expected to update status with organizing team so that the organizing team would be able to update the progress to public.
 
 
-** Criteria to Accept/Reject proposals**
+**Criteria to Accept/Reject proposals**
 
 * Talk without presentation shouldn't be selected under any circumstances.
 * Talk should only be selected based on content not on Employer request/popularity of the speaker.
@@ -36,6 +36,6 @@ proposers through junction setup for CFP (http://in.pycon.org/cfp/pycon-india-20
 * Presentation shouldn't be using employer's template and also it should not advertise about the employer.
 * Feedback on why a proposal is accepted/rejected should be updated in junction.
 
-*** Workshops**
+**Workshops**
    * Workshops are for 2 hours and 30 minutes. This requires hands on experience. Scope of the workshop and the take away from attending the workshop need to be carefully crafted.
   * It is highly recommended for proposers to upload the workshop content.
