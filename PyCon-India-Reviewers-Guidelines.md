@@ -13,7 +13,7 @@ proposers through junction setup for CFP (http://in.pycon.org/cfp/pycon-india-20
 **Expectations from Proposals**
 
 * Proposal should mention clearly on the topics covered. If any proposal lack enough information, reviewers should comment on the proposal.
-* Proposers should give ample details about his work on the topic, for eg., blog posts or open source contributions if any.
+* Proposers should give ample details about their work on the topic, for eg., blog posts or open source contributions if any.
 * If a proposal is too broad and 40 minutes is too less to cover, reviewers should give feedback about it.
 * Plagiarised proposals shouldn't be encouraged.
 * Repeated proposals from last year is discouraged. Exceptions are fine in case the coverage depth is more compared to last year.
