@@ -1,3 +1,4 @@
 This page is a place to aggregate lessons learned and ideas generated while organizing/attending PyCons and other events.  We wouldn't want ideas to be lost in mailing list threads!
 
 * [Distributed workshops before the actual conference](https://mail.python.org/pipermail/inpycon/2015-May/009774.html). 
+* [Missed call based feedback/voting system for talks](https://mail.python.org/pipermail/inpycon/2014-September/009094.html)
