@@ -32,3 +32,30 @@
 - http://www.meetup.com/OpenStack-User-Group-Bangalore/
 - http://www.meetup.com/Bangalore-Linux-System-Administration-Meetup/
   
+#### Pune
+
+- http://www.meetup.com/All-Things-Technology-BigData-Pune-Group/
+- http://www.meetup.com/PyLadies-Pune/
+- http://www.meetup.com/Free-Python-Django-Workshop/
+- http://www.meetup.com/Idiomatic-Python/
+- http://www.meetup.com/Zen-Programmers/
+- http://www.meetup.com/PuneSoftwareTesters/
+- http://www.meetup.com/Django-Enthusiasts/
+- http://www.meetup.com/Pune-Internet-of-Things-Meetup/
+- http://www.meetup.com/Pune-Web-Designers-and-Developers-Meetup1/
+- http://www.meetup.com/Big-Data-Meetup-Pune-Chapter/
+- http://www.meetup.com/PuneOpenStack/
+- http://www.meetup.com/CloudStack-Pune-Meetup/
+- http://www.meetup.com/Big-Data-user-group-Pune/
+- http://www.meetup.com/OpenStack-Pune/
+- http://www.meetup.com/Hacking-and-Information-Security/
+- http://www.meetup.com/the-peg/
+- http://www.meetup.com/AmazonAWS-India/
+- http://www.meetup.com/MongoDB-Pune-User-Group/
+- http://www.meetup.com/Software-Developers-In-Pune/
+- http://www.meetup.com/Papers-we-love-Pune/
+- http://www.meetup.com/Cloud-computing-aws-and-scalability/
+- http://www.meetup.com/pune-big-data-meetup/
+- http://www.meetup.com/Docker-Pune/
+- http://www.meetup.com/The-Internet-of-Things/
+- http://www.meetup.com/PythonPune/
