@@ -1,3 +1,5 @@
+List of meetup groups where Python is one of the topics for discussion.
+
 #### Bangalore
 
 - http://www.meetup.com/Internet-of-Things-in-Bluemix/
