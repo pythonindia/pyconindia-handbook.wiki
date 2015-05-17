@@ -1,0 +1,34 @@
+#### Bangalore
+
+- http://www.meetup.com/Internet-of-Things-in-Bluemix/
+- http://www.meetup.com/BangPypers/
+- http://www.meetup.com/Docker-Bangalore/
+- http://www.meetup.com/MySQL-User-Camp-Bangalore/
+- http://www.meetup.com/Bangalore-Data-Scientists/
+- http://www.meetup.com/Indian-OpenStack-User-Group/
+- http://www.meetup.com/KnowBigData/
+- http://www.meetup.com/Real-Time-Data-Processing-and-Cloud-Computing/
+- http://www.meetup.com/lspe-in/
+- http://www.meetup.com/bug-bangalore/
+- http://www.meetup.com/Internet-of-Things-Bangalore/
+- http://www.meetup.com/Bangalore-Storage-and-Data-Management-Group/
+- http://www.meetup.com/Data-Structure-and-Algorithm-Meetup/
+- http://www.meetup.com/Bangalore-Machine-Learning-Algorithm-Developers-group/
+- http://www.meetup.com/DataKind-Bangalore/
+- http://www.meetup.com/Apache-Cassandra/
+- http://www.meetup.com/DevOps-Meetup/
+- http://www.meetup.com/Docker-Bangalore/
+- http://www.meetup.com/India-PUG/
+- http://www.meetup.com/Docker-Bangalore/
+- http://www.meetup.com/APIthon-SaaS-Products-Meetup/
+- http://www.meetup.com/Ansible-Bangalore/
+- http://www.meetup.com/Bangalore-Big-Data-Professionals-Meetup/
+- http://www.meetup.com/IoT-Craft-Open-Source-Internet-of-Things-Group/
+- http://www.meetup.com/Bangalore-Cassandra-Users/
+- http://www.meetup.com/Elasticsearch-Explorers/
+- http://www.meetup.com/Bangalore-TechMeetups/
+- http://www.meetup.com/Bangalore-Debian-Users/
+- http://www.meetup.com/Bangalore-Django-User-Group/
+- http://www.meetup.com/OpenStack-User-Group-Bangalore/
+- http://www.meetup.com/Bangalore-Linux-System-Administration-Meetup/
+  
