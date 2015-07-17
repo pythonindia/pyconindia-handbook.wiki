@@ -19,9 +19,7 @@ List of meetup groups where Python is one of the topics for discussion.
 - http://www.meetup.com/DataKind-Bangalore/
 - http://www.meetup.com/Apache-Cassandra/
 - http://www.meetup.com/DevOps-Meetup/
-- http://www.meetup.com/Docker-Bangalore/
 - http://www.meetup.com/India-PUG/
-- http://www.meetup.com/Docker-Bangalore/
 - http://www.meetup.com/APIthon-SaaS-Products-Meetup/
 - http://www.meetup.com/Ansible-Bangalore/
 - http://www.meetup.com/Bangalore-Big-Data-Professionals-Meetup/
